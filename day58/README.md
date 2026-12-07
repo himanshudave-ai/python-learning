@@ -3,7 +3,7 @@
 ## Programs Covered
 - program1_dbscan_basic.py
 - program2_dbscan_visualization.py
-- program3_dbscan_core_border_noise.py
+- program3_dbscan_epsilon_effect.py
 - program4_dbscan_min_samples_effect.py
 - program5_dbscan_vs_kmeans.py
 - program6_dbscan_iris.py
